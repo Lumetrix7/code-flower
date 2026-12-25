@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>С днём рождения!</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="roses.js"></script>
+</head>
+
+<body>
+  <main class="page">
+    <div class="stage">
+      <canvas id="bouquet-canvas" role="img" aria-label="Объёмный букет кустовых роз из светящихся символов"></canvas>
+    </div>
+    <footer class="greeting">
+      <h1>С днём рождения!</h1>
+      <p class="wish">
+        Пусть каждый твой день будет таким же ярким, нежным и полным чудес.<br>
+        Счастья, тепла, улыбок и исполнения самых заветных желаний!
+      </p>
+      <div class="controls">
+        <button id="card-btn" class="btn btn-primary" type="button">Открытка</button>
+        <button id="replay-btn" class="btn" type="button">Повторить анимацию</button>
+      </div>
+    </footer>
+  </main>
+
+  <div id="card-modal" class="card-modal" hidden aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="card-title">
+    <div class="card-box">
+      <button id="card-close" class="card-close" type="button" aria-label="Закрыть открытку">&times;</button>
+      <h2 id="card-title">С днём рождения, Мила!</h2>
+      <p>
+        Хочу пожелать тебе бесконечного света внутри, лёгкости на душе и людей рядом,
+        с которыми всегда тепло и спокойно.
+      </p>
+      <p>
+        Пусть сбывается всё, о чём ты мечтаешь, каждый новый день приносит радость,
+        а в жизни всегда будет место для красоты, любви и маленьких чудес — таких же нежных, как эти розы.
+      </p>
+      <p class="card-sign">Обнимаю крепко! ✨</p>
+    </div>
+  </div>
+</body>
+
+</html>
